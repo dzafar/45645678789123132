@@ -1,0 +1,818 @@
+.front-page {
+    h2 {
+        padding-bottom: vw(40px, $mobile);
+
+        @media (min-width: $tab) {
+            padding-bottom: vw(40px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            padding-bottom: 60px;
+        }
+    }
+}
+
+h2.slider-quotes__title {
+    max-width: vw(251px, $mobile);
+
+    @media (min-width: $tab) {
+        max-width: vw(510px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+        max-width: vw(725px, $desktop);
+    }
+}
+
+.slider-quotes {
+    display: flex;
+    flex-direction: column;
+    gap: vw(32px, $mobile);
+
+    @media (min-width: $desk) {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        flex-direction: row-reverse;
+    }
+
+    .slider-quotes_left {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        height: 100%;
+
+        @media (min-width: $desk) {
+            flex-direction: column;
+            min-height: vw(190px, $desktop);
+        }
+    }
+
+    .splide__slide {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+
+        svg {
+            flex: 0 0 auto;
+            width: vw(20.168px, $mobile);
+            height: vw(19.924px, $mobile);
+
+            @media (min-width: $tab) {
+                width: vw(44.37px, $tablet);
+                height: vw(43.834px, $tablet);
+            }
+
+            @media (min-width: $desk) {
+                width: vw(56.156px, $desktop);
+                height: vw(55.477px, $desktop);
+            }
+        }
+    }
+
+    .splide__list {
+        min-height: vw(72px, $mobile);
+
+        @media (min-width: $tab) {
+            min-height: vw(180px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            min-height: vw(190px, $desktop);
+        }
+    }
+
+    .author {
+        text-transform: uppercase;
+        width: auto;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        margin-bottom: auto;
+        white-space: pre-line;
+        text-align: left;
+        gap: vw(8px, $mobile);
+
+        @media (min-width: $tab) {
+            gap: vw(12px, $tablet);
+            width: vw(240px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            text-align: center;
+            width: vw(405px, $desktop);
+            padding: 0 vw(70px, $desktop);
+            flex: 0 0 auto;
+            gap: vw(12px, $desktop);
+        }
+    }
+
+    .splide__pagination {
+        display: none;
+    }
+
+    .text--40 {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        width: vw(345px, $mobile);
+        gap: vw(15px, $mobile);
+
+        @media (min-width: $tab) {
+            width: vw(708px, $tablet);
+            gap: vw(20px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            gap: vw(30px, $desktop);
+            min-height: vw(96px, $desktop);
+            max-width: vw(1114px, $desktop);
+            margin-left: auto;
+        }
+    }
+
+    .text--40 svg:first-of-type {
+        margin-bottom: auto;
+    }
+
+    .text--40 svg:last-of-type {
+        margin-top: auto;
+    }
+}
+
+h2.copyright-items__title {
+    max-width: vw(315px, $mobile);
+
+    @media (min-width: $tab) {
+        max-width: vw(606px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+        max-width: vw(735px, $desktop);
+    }
+}
+
+.copyright-items {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: vw(20px, $mobile);
+
+    @media (min-width: $tab) {
+        grid-template-columns: 100%;
+        gap: vw(20px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+        grid-template-columns: calc(50% - vw(10px, $desktop)) calc(50% - vw(10px, $desktop));
+        gap: vw(30px, $desktop) vw(20px, $desktop);
+    }
+
+    .copyright__content {
+        display: flex;
+        flex-direction: column;
+        gap: vw(10px, $mobile);
+
+        @media (min-width: $tab) {
+            gap: vw(10px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            gap: vw(15px, $desktop);
+        }
+    }
+
+    .copyright__item {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        background: var(--Grey, #F7F7F7);
+        gap: vw(10px, $mobile);
+        border-radius: vw(10px, $mobile);
+        padding: vw(20px, $mobile);
+
+        @media (min-width: $tab) {
+            flex-direction: row;
+            gap: vw(20px, $tablet);
+            border-radius: vw(10px, $tablet);
+            padding: vw(24px, $tablet) vw(20px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            gap: vw(20px, $desktop);
+            border-radius: vw(10px, $desktop);
+            padding: vw(30px, $desktop);
+        }
+
+        p {
+            color: var(--Black, #151515);
+            font-family: $Manrope;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 140%;
+            font-size: vw(14px, $mobile);
+
+            @media (min-width: $tab) {
+                font-size: vw(20px, $tablet);
+            }
+
+            @media (min-width: $desk) {
+                font-size: vw(20px, $desktop);
+            }
+        }
+
+        h3 {
+            color: var(--Black, #151515);
+            font-family: $Georgia;
+            font-style: normal;
+            font-weight: 700;
+            line-height: 120%;
+            font-size: vw(20px, $mobile);
+
+            @media (min-width: $tab) {
+                font-size: vw(27px, $tablet);
+            }
+
+            @media (min-width: $desk) {
+                font-size: vw(32px, $desktop);
+            }
+        }
+    }
+
+    .copyright__text {
+        @include line-camp(3)
+    }
+
+    .copyright__item img {
+        height: auto;
+        object-fit: contain;
+        flex: 0 0 vw(56px, $mobile);
+        width: vw(56px, $mobile);
+
+        @media (min-width: $tab) {
+            flex: 0 0 vw(86px, $tablet);
+            width: vw(86px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            flex: 0 0 vw(86px, $desktop);
+            width: vw(86px, $desktop);
+        }
+    }
+
+    .copyright__link {
+        display: flex;
+        flex-direction: row;
+        margin-top: auto;
+        align-items: center;
+        transition: all 0.3s;
+        gap: vw(8px, $mobile);
+
+        @media (min-width: $tab) {
+            gap: vw(8px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            gap: vw(8px, $desktop);
+        }
+
+        a {
+            color: var(--Black, #151515);
+            font-family: $Georgia;
+            font-style: normal;
+            font-weight: 700;
+            line-height: 120%;
+            font-size: vw(16px, $mobile);
+
+            @media (min-width: $tab) {
+                font-size: vw(18px, $tablet);
+            }
+
+            @media (min-width: $desk) {
+                font-size: vw(18px, $desktop);
+            }
+        }
+
+        svg {
+            flex: 0 0 auto;
+            transition: all 0.3s;
+            width: vw(16px, $mobile);
+            height: vw(16px, $mobile);
+
+            @media (min-width: $tab) {
+                width: vw(16px, $tablet);
+                height: vw(16px, $tablet);
+            }
+
+            @media (min-width: $desk) {
+                width: vw(13.333px, $desktop);
+                height: vw(13.333px, $desktop);
+            }
+        }
+
+        path {
+            transition: all 0.3s;
+            fill: black;
+        }
+
+        @media (any-hover: hover) {
+            &:hover path {
+                fill: var(--New-red, #A32A29);
+            }
+
+            &:hover a {
+                text-decoration: none;
+                color: var(--New-red, #A32A29);
+            }
+        }
+    }
+}
+
+.show-more {
+    display: block;
+    margin: 0 auto;
+    color: var(--Black, #151515);
+    font-family: $Georgia;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 120%;
+    transition: all 0.3s;
+    font-size: vw(16px, $mobile);
+    margin-top: vw(30px, $mobile);
+
+    @media (min-width: $tab) {
+        font-size: vw(18px, $tablet);
+        margin-top: vw(40px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+        font-size: vw(18px, $desktop);
+        margin-top: vw(80px, $desktop);
+    }
+
+    @media (any-hover: hover) {
+        &:hover {
+            text-decoration: none;
+            color: var(--New-red, #A32A29);
+        }
+    }
+}
+
+.socials-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: vw(15px, $mobile) vw(8px, $mobile);
+    // max-width: vw(288px, $mobile);
+
+    @media (min-width: $tab) {
+        gap: vw(18px, $tablet);
+        max-width: 100%;
+    }
+
+    @media (min-width: $desk) {
+        gap: vw(20px, $desktop);
+        max-width: vw(800px, $desktop);
+    }
+
+    .dropdown-list,
+    .social-item.dropdown,
+    .social-item>a {
+        position: relative;
+        background: #FFF;
+        padding: vw(10px, $mobile);
+        border-radius: vw(2px, $mobile);
+        border: vw(1px, $mobile) solid var(--pink, #B69B9B);
+        min-height: vw(40px, $mobile);
+
+        @media (min-width: $tab) {
+            padding: vw(13.6px, $tablet);
+            border-radius: vw(2px, $tablet);
+            border: vw(1px, $tablet) solid var(--pink, #B69B9B);
+            min-height: vw(60px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            padding: vw(13.6px, $desktop);
+            border-radius: vw(2px, $desktop);
+            border: vw(1px, $tablet) solid var(--pink, #B69B9B);
+            min-height: vw(60px, $desktop);
+        }
+    }
+
+    .social-item.dropdown {
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        // justify-content: space-around;
+        justify-content: flex-end;
+        padding: 0;
+        width: vw(60px, $mobile);
+        border-radius: vw(4px, $mobile);
+
+        @media (min-width: $tab) {
+            width: vw(102px, $tablet);
+            border-radius: vw(4px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            width: vw(102px, $desktop);
+            border-radius: vw(4px, $desktop);
+        }
+    }
+
+    .social-item__img,
+    .social-item__svg {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+    }
+
+    .social-item__svg {
+        width: vw(28px, $mobile);
+        flex: 0 0 vw(28px, $mobile);
+
+        @media (min-width: $tab) {
+            width: vw(42px, $tablet);
+            flex: 0 0 vw(42px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            width: vw(42px, $desktop);
+            flex: 0 0 vw(42px, $desktop);
+        }
+    }
+
+    .social-item__img {
+        width: calc(100% - vw(28px, $mobile));
+        flex: 0 0 calc(100% - vw(28px, $mobile));
+        border-radius: vw(2px, $mobile);
+        border-right: vw(1px, $mobile) solid var(--pink, #B69B9B);
+
+        @media (min-width: $tab) {
+            width: calc(100% - vw(42px, $tablet));
+            flex: 0 0 calc(100% - vw(42px, $tablet));
+            border-radius: vw(2px, $tablet);
+            border-right: vw(1px, $tablet) solid var(--pink, #B69B9B);
+        }
+
+        @media (min-width: $desk) {
+            width: calc(100% - vw(42px, $desktop));
+            flex: 0 0 calc(100% - vw(42px, $desktop));
+            border-radius: vw(2px, $desktop);
+            border-right: vw(1px, $tablet) solid var(--pink, #B69B9B);
+        }
+    }
+
+    .social-item>a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: vw(4px, $mobile);
+
+        @media (min-width: $tab) {
+            border-radius: vw(4px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            border-radius: vw(4px, $desktop);
+        }
+    }
+
+    .dropdown-list {
+        display: flex;
+        flex-direction: column;
+        min-width: 100%;
+        position: absolute;
+        visibility: hidden;
+        opacity: 0;
+        transition: all 0.3s;
+        transform: translateY(100%);
+        left: vw(-1px, $mobile);
+        bottom: vw(-5px, $mobile);
+        padding: vw(8px, $mobile) vw(6px, $mobile);
+        gap: vw(3px, $mobile);
+
+        @media (min-width: $tab) {
+            left: vw(-1px, $tablet);
+            bottom: vw(-10px, $tablet);
+            padding: vw(12px, $tablet) vw(8px, $tablet);
+            gap: vw(5px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            left: vw(-1px, $desktop);
+            bottom: vw(-10px, $desktop);
+            padding: vw(12px, $desktop) vw(8px, $desktop);
+            gap: vw(5px, $desktop);
+        }
+    }
+
+    .dropdown-list a {
+        text-wrap: nowrap;
+        color: var(--Black, #151515);
+        font-family: $Manrope;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 140%;
+        transition: all 0.3s;
+        font-size: vw(12px, $mobile);
+
+        @media (min-width: $tab) {
+            font-size: vw(16px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            font-size: vw(16px, $desktop);
+        }
+    }
+
+    @media (any-hover: hover) {
+        .dropdown-list a:hover {
+            color: var(--New-red, #A32A29);
+        }
+    }
+
+    .social-item.dropdown.active .dropdown-list {
+        visibility: visible;
+        opacity: 1;
+    }
+
+    .social-item {
+        position: relative;
+        display: flex;
+        transition: all 0.3s;
+    }
+
+    img.icon_hover {
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        right: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s;
+    }
+
+    @media (any-hover: hover) {
+        .social-item.dropdown:hover {
+            border-color: var(--pink, #B69B9B);
+        }
+    }
+
+    @media (any-hover: hover) {
+        .social-item:hover {
+            border-color: transparent;
+        }
+    }
+
+    @media (any-hover: hover) {
+        .social-item:hover img.icon_hover {
+            opacity: 1;
+            visibility: visible;
+        }
+    }
+
+    svg,
+    img {
+        width: vw(21.8px, $mobile);
+        height: vw(21.8px, $mobile);
+        object-fit: contain;
+
+
+        @media (min-width: $tab) {
+            width: vw(32.7px, $tablet);
+            height: vw(32.7px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            width: vw(32.7px, $desktop);
+            height: vw(32.7px, $desktop);
+        }
+    }
+}
+
+h2.footer-block__title {
+    max-width: vw(200px, $mobile);
+
+    @media (min-width: $tab) {
+        max-width: vw(387px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+        max-width: vw(490px, $desktop);
+    }
+}
+
+.footer-block {
+    display: flex;
+    // gap: vw(30px, $mobile);
+    flex-direction: column;
+
+    @media (min-width: $tab) {
+        // gap: vw(80px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+        flex-direction: row;
+        // gap: vw(80px, $desktop);
+    }
+
+    &>*:last-child {
+        padding-top: vw(30px, $mobile);
+
+        @media (min-width: $tab) {
+            padding-top: vw(40px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            padding-top: 0;
+            padding-left: vw(40px, $desktop);
+        }
+    }
+
+    &>*:first-child {
+        padding-bottom: vw(30px, $mobile);
+        border-bottom: vw(1px, $mobile) solid rgba(21, 21, 21, 0.20);
+
+        @media (min-width: $tab) {
+            padding-bottom: vw(40px, $tablet);
+            border-bottom: vw(1px, $tablet) solid rgba(21, 21, 21, 0.20);
+        }
+
+        @media (min-width: $desk) {
+            padding-bottom: unset;
+            border-bottom: unset;
+            padding-right: vw(40px, $desktop);
+            border-right: vw(1px, $desktop) solid rgba(21, 21, 21, 0.20);
+        }
+    }
+
+    form {
+        flex: 0 0 auto;
+        width: 100%;
+
+        @media (min-width: $desk) {
+            width: vw(845px, $desktop);
+        }
+    }
+}
+
+.invite-footer__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: vw(31px, $mobile);
+
+    @media (min-width: $tab) {
+        gap: vw(34px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+        gap: vw(34px, $desktop);
+    }
+}
+
+.invite-footer {
+    display: flex;
+    flex-direction: row;
+    gap: vw(10px, $mobile);
+
+    @media (min-width: $tab) {
+        gap: vw(24px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+        gap: vw(24px, $desktop);
+    }
+
+    .invite-footer__inner {
+        display: flex;
+        flex-direction: column;
+        gap: vw(10px, $desktop);
+
+        @media (min-width: $tab) {
+            gap: vw(30px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            gap: vw(25px, $desktop);
+        }
+
+
+        h3 {
+            color: var(--Black, #151515);
+            font-family: $Georgia;
+            font-style: normal;
+            font-weight: 900;
+            line-height: 120%;
+            max-width: vw(250px, $mobile);
+            font-size: vw(30px, $mobile);
+
+            @media (min-width: $tab) {
+                max-width: vw(250px, $tablet);
+                font-size: vw(40px, $tablet);
+            }
+
+            @media (min-width: $desk) {
+                max-width: vw(300px, $desktop);
+                font-size: vw(45px, $desktop);
+            }
+        }
+    }
+
+    .invite-footer__img {
+        display: none;
+        object-fit: contain;
+        object-position: top;
+        flex: 0 0 auto;
+        width: vw(149px, $mobile);
+
+        @media (min-width: $tab) {
+            width: vw(280px, $tablet);
+            display: block;
+        }
+
+        @media (min-width: $desk) {
+            width: vw(280px, $desktop);
+        }
+    }
+
+    .invite-footer__img--mobile {
+        display: flex;
+        flex-direction: row;
+        gap: vw(10px, $mobile);
+    }
+
+    .invite-footer__img--mobile .invite-footer__img {
+        display: block;
+
+        @media (min-width: $tab) {
+            display: none;
+        }
+    }
+
+    .invite-footer__email {
+        display: flex;
+        margin-top: vw(5px, $mobile);
+        flex-direction: row;
+        align-items: center;
+        gap: vw(8px, $mobile);
+
+        @media (min-width: $tab) {
+            margin-top: auto;
+            gap: vw(18px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            gap: vw(10px, $desktop);
+        }
+
+        svg {
+            flex: 0 0 auto;
+            width: vw(20px, $mobile);
+            height: vw(17.333px, $mobile);
+
+            @media (min-width: $tab) {
+                width: vw(33.333px, $tablet);
+                height: vw(28px, $tablet);
+            }
+
+            @media (min-width: $desk) {
+                width: vw(33.333px, $desktop);
+                height: vw(28px, $desktop);
+            }
+        }
+    }
+}
+
+
+.footer__body {
+    opacity: 0.6;
+    color: #151515;
+    text-align: center;
+    font-family: $Manrope;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%;
+    border-top: vw(1px, $mobile) solid rgba(21, 21, 21, 0.30);
+    font-size: vw(14px, $mobile);
+    padding: vw(15px, $mobile);
+
+    @media (min-width: $tab) {
+        border-top: vw(1px, $tablet) solid rgba(21, 21, 21, 0.30);
+        font-size: vw(14px, $tablet);
+        padding: vw(20px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+        border-top: vw(1px, $desktop) solid rgba(21, 21, 21, 0.30);
+        font-size: vw(14px, $desktop);
+        padding: vw(30px, $desktop);
+    }
+}

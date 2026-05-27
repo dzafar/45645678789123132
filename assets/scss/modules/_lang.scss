@@ -1,0 +1,234 @@
+.lang {
+  cursor: pointer;
+  position: relative;
+  color: white;
+  transition: all 0.3s;
+  // width: vw(53px, $mobile);
+  border-radius: vw(2.585px, $mobile);
+  border: vw(0.646px, $mobile) solid white;
+
+  @media (min-width: $tab) {
+    color: white;
+    // width: vw(82px, $tablet);
+    border-radius: vw(2.585px, $tablet);
+    border: vw(0.646px, $tablet) solid white;
+  }
+
+  @media (min-width: $desk) {
+    // width: vw(82px, $desktop);
+    border-radius: vw(2.585px, $desktop);
+    color: var(--New-red, #A32A29);
+    border: vw(0.646px, $desktop) solid var(--pink, #B69B9B);
+  }
+
+  &,
+  & * {
+    text-align: center;
+    font-family: $Manrope;
+    font-style: normal;
+    font-weight: 400;
+    text-transform: uppercase;
+    line-height: 112.5%;
+    font-size: vw(16px, $mobile);
+    transition: all 0.3s;
+
+    @media (min-width: $tab) {
+      font-size: vw(16px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+      font-size: vw(16px, $desktop);
+    }
+  }
+
+
+  &.active {
+    background: #B69B9B;
+
+    .lang__drop-item,
+    .lang__drop-item--current,
+    .lang__current {
+      background: #B69B9B;
+      color: white;
+    }
+
+    .lang__drop {
+      color: white;
+    }
+
+    .lang__current span {
+      border-color: white;
+    }
+
+    span {
+      color: white;
+      border-color: white;
+    }
+
+    path {
+      stroke: white !important;
+    }
+  }
+
+  @media (any-hover: hover) {
+    &:hover {
+      background: #B69B9B;
+
+      .lang__drop-item,
+      .lang__drop-item--current,
+      .lang__current {
+        background: #B69B9B;
+        color: white;
+      }
+
+      .lang__drop {
+        color: white;
+      }
+
+      .lang__current span {
+        border-color: white;
+      }
+
+      span {
+        color: white;
+        border-color: white;
+      }
+
+      path {
+        stroke: white !important;
+      }
+    }
+  }
+
+
+  &__current {
+    display: flex;
+    align-items: center;
+    position: relative;
+    justify-content: space-around;
+
+    &>* {
+      width: 100%;
+      padding: vw(8.5px, $mobile);
+
+      @media (min-width: $tab) {
+        padding: vw(13px, $tablet) vw(9px, $tablet);
+      }
+
+      @media (min-width: $desk) {
+        padding: vw(13px, $desktop) vw(9px, $desktop);
+      }
+    }
+
+    span {
+      border-right: vw(1px, $mobile) solid white;
+
+      @media (min-width: $tab) {
+        border-right: vw(1px, $tablet) solid white;
+      }
+
+      @media (min-width: $desk) {
+        border-right: vw(1px, $desktop) solid #B69B9B;
+      }
+    }
+
+    path {
+      stroke: #b69b9b;
+    }
+  }
+
+  &__drop {
+    position: absolute;
+    width: 100%;
+    top: calc(100% + vw(5px, $mobile));
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+    z-index: 10;
+    border-radius: vw(2.585px, $mobile);
+    border: vw(0.646px, $mobile) solid transparent;
+
+    @media (min-width: $tab) {
+      top: calc(100% + vw(5px, $tablet));
+      border-radius: vw(2.585px, $tablet);
+      border: vw(0.646px, $tablet) solid transparent;
+    }
+
+    @media (min-width: $desk) {
+      top: calc(100% + vw(5px, $desktop));
+      border-radius: vw(2.585px, $desktop);
+      border: vw(0.646px, $desktop) solid transparent;
+    }
+  }
+
+  .lang__drop a {
+    color: white;
+    text-align: left;
+  }
+
+  .lang__drop span {
+    text-align: left;
+  }
+
+  &__drop-item {
+    cursor: pointer;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+
+    // &:hover {
+    //   background-color: rgba(0, 0, 0, 0.1);
+    // }
+  }
+
+  &__drop-item--current {
+    color: var(--accent-color);
+    pointer-events: none;
+  }
+
+  .lang__current svg {
+    height: vw(6.775px, $mobile);
+
+    @media (min-width: $tab) {
+      height: vw(10.483px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+      height: vw(10.483px, $desktop);
+    }
+  }
+
+  &.active {
+    .lang__drop {
+      opacity: 1;
+      visibility: visible;
+      background: #B69B9B;
+      color: white;
+      border: vw(0.646px, $mobile) solid white;
+      padding: vw(8px, $mobile);
+      gap: vw(6px, $mobile);
+
+      @media (min-width: $tab) {
+        color: white;
+        border: vw(0.646px, $tablet) solid white;
+        padding: vw(14px, $tablet);
+        gap: vw(8px, $tablet);
+      }
+
+      @media (min-width: $desk) {
+        color: var(--New-red, #A32A29);
+        border: vw(0.646px, $desktop) solid var(--pink, #B69B9B);
+        padding: vw(14px, $desktop);
+        gap: vw(8px, $desktop);
+      }
+    }
+
+    .lang__current svg {
+      transform: rotate(180deg);
+    }
+  }
+
+}

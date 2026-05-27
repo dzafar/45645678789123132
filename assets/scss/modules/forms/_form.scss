@@ -1,0 +1,249 @@
+@import './components/statements';
+
+.form__notice {
+    width: 100%;
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    @media (min-width: $desk) {
+        width: vw(805px, $desktop);
+    }
+}
+
+.form {
+    &[data-sent="true"] {
+        display: none;
+    }
+
+    display: flex;
+    flex-direction: column;
+    gap: vw(12px, $mobile);
+
+    @media (min-width: $tab) {
+        gap: vw(20px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+        gap: vw(20px, $desktop);
+    }
+
+    textarea::placeholder,
+    input::placeholder {
+        color: #999;
+    }
+
+    button,
+    textarea,
+    input {
+        width: 100%;
+        border-radius: vw(4px, $mobile);
+        border: vw(1px, $mobile) solid #C1C1C1;
+        background: #F7F7F7;
+        color: var(--New-red, #A32A29);
+        font-family: $Manrope;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 130%;
+        font-size: vw(15px, $mobile);
+        padding: vw(13.4px, $mobile);
+        transition: all 0.3s;
+
+        @media (min-width: $tab) {
+            border-radius: vw(4px, $tablet);
+            border: vw(1px, $tablet) solid #C1C1C1;
+            background: #F7F7F7;
+            font-size: vw(18px, $tablet);
+            padding: vw(17px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            border-radius: vw(4px, $desktop);
+            border: vw(1px, $desktop) solid #C1C1C1;
+            background: #F7F7F7;
+            font-size: vw(18px, $desktop);
+            padding: vw(17px, $desktop);
+        }
+    }
+
+
+    button:focus,
+    textarea:focus,
+    input:focus,
+    button:active,
+    textarea:active,
+    input:active {
+        border-color: var(--New-red, #A32A29);
+    }
+
+    @media (any-hover: hover) {
+        button:hover,
+        textarea:hover,
+        input:hover {
+            border-color: var(--New-red, #A32A29);
+        }
+    }
+
+    textarea {
+        resize: vertical;
+        min-height: vw(100px, $mobile);
+
+        @media (min-width: $tab) {
+            min-height: vw(165px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            min-height: vw(165px, $desktop);
+        }
+    }
+
+    textarea:active {
+        transition: unset;
+    }
+
+    input[type="checkbox"] {
+        accent-color: #A32A29;
+        width: vw(18px, $mobile);
+        height: vw(18px, $mobile);
+
+        @media (min-width: $tab) {
+            width: vw(18px, $tablet);
+            height: vw(18px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            width: vw(18px, $desktop);
+            height: vw(18px, $desktop);
+        }
+    }
+
+    label.contacts-form__checkbox-label {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: vw(8px, $mobile);
+        margin-top: vw(-7px, $mobile);
+
+        @media (min-width: $tab) {
+            gap: vw(11px, $tablet);
+            margin-top: vw(-6px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            gap: vw(11px, $desktop);
+            margin-top: vw(-6px, $desktop);
+        }
+    }
+
+    button.submit {
+        color: black;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        background: transparent;
+        text-transform: uppercase;
+        border-radius: vw(4px, $mobile);
+        border: vw(1px, $mobile) solid var(--New-red, #A32A29);
+        gap: vw(15px, $mobile);
+
+        @media (min-width: $tab) {
+            border-radius: vw(4px, $tablet);
+            border: vw(1px, $tablet) solid var(--New-red, #A32A29);
+            gap: vw(15px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            border-radius: vw(4px, $desktop);
+            border: vw(1px, $desktop) solid var(--New-red, #A32A29);
+            gap: vw(15px, $desktop);
+        }
+
+        svg {
+            width: vw(48px, $mobile);
+            height: vw(13px, $mobile);
+
+            @media (min-width: $tab) {
+                width: vw(48px, $tablet);
+                height: vw(13px, $tablet);
+            }
+
+            @media (min-width: $desk) {
+                width: vw(48px, $desktop);
+                height: vw(13px, $desktop);
+            }
+        }
+
+        path {
+            fill: black;
+            transition: all 0.3s;
+        }
+    }
+
+    @media (any-hover: hover) {
+        button.submit:hover {
+            background: var(--New-red, #A32A29);
+            color: white;
+
+            path {
+                fill: white;
+            }
+        }
+    }
+
+    .form__label {
+        position: relative;
+
+        textarea,
+        input {
+            padding-left: vw(45px, $mobile);
+
+            @media (min-width: $tab) {
+                padding-left: vw(72px, $tablet);
+            }
+
+            @media (min-width: $desk) {
+                padding-left: vw(72px, $desktop);
+            }
+        }
+
+        svg {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: vw(15px, $mobile);
+            height: vw(15px, $mobile);
+            left: vw(15px, $mobile);
+
+            @media (min-width: $tab) {
+                width: vw(18px, $tablet);
+                height: vw(20px, $tablet);
+                left: vw(15px, $tablet);
+            }
+
+            @media (min-width: $desk) {
+                width: vw(18px, $desktop);
+                height: vw(20px, $desktop);
+                left: vw(15px, $desktop);
+            }
+        }
+    }
+
+    .form__label--textarea svg {
+        transform: unset;
+        top: vw(15px, $mobile);
+
+        @media (min-width: $tab) {
+            top: vw(20px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            top: vw(20px, $desktop);
+        }
+    }
+
+    label[data-validate="false"] * {
+        border-color: red;
+    }
+}

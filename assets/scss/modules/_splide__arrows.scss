@@ -1,0 +1,76 @@
+.splide__arrows {
+    width: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    gap: vw(8px, $mobile);
+
+    @media (min-width: $tab) {
+        gap: vw(12px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+        width: vw(405px, $desktop);
+        gap: vw(12px, $desktop);
+
+        // position: absolute;
+        // bottom: 0;
+        // left: 0;
+    }
+
+    button {
+        display: flex;
+        border: 1px solid;
+        border-color: var(--New-red, #A32A29);
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s;
+        width: vw(40px, $mobile);
+        height: vw(40px, $mobile);
+        border-radius: vw(2.5px, $mobile);
+
+        @media (min-width: $tab) {
+            width: vw(64px, $tablet);
+            height: vw(64px, $tablet);
+            border-radius: vw(4px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            width: vw(64px, $desktop);
+            height: vw(64px, $desktop);
+            border-radius: vw(4px, $desktop);
+        }
+
+        path {
+            transition: all 0.3s;
+            fill: var(--pink, #A32A29);
+        }
+    }
+
+    @media (any-hover: hover) {
+        button:hover {
+            background: var(--pink, #A32A29);
+
+            path {
+                fill: white;
+            }
+        }
+    }
+
+    svg {
+        width: vw(8.906px, $mobile);
+        height: vw(15.625px, $mobile);
+
+        @media (min-width: $tab) {
+            width: vw(14.25px, $tablet);
+            height: vw(25px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            width: vw(14.25px, $desktop);
+            height: vw(25px, $desktop);
+        }
+    }
+}

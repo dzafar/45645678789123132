@@ -1,0 +1,37 @@
+//Экраны макета VW
+$mobile: 375px;
+$tablet: 768px;
+$desktop: 1920px;
+
+//Точки перехода экранов (брекпоинты)
+$tab: 768px;
+$desk: 1024px;
+
+//Шрифты
+$Annabelle: Annabelle;
+$Georgia: Georgia;
+$Manrope: Manrope;
+
+// CSS-переменные для смены тем
+:root {
+  // Светлая тема по умолчанию
+  --primary-color: #fff;
+  --secondary-color: #f5f5f5;
+  --text-color: black;
+}
+
+[data-theme='dark'] {
+  --primary-color: #000000;
+  --secondary-color: #333333;
+  --text-color: #ffffff;
+}
+
+
+@media(min-width:$tab){
+ 
+}
+@media(min-width:$desk){
+    
+}
+
+

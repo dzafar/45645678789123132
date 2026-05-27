@@ -1,0 +1,93 @@
+body {
+    animation: loadPage .15s ease forwards;
+    background: var(--primary-color);
+    color: var(--text-color);
+}
+
+body {
+    &::-webkit-scrollbar {
+        display: none;
+    }
+
+    @media (min-width: $desk) {
+        &::-webkit-scrollbar {
+            display: block;
+            width: vw(4px, $desktop);
+        }
+
+        &::-webkit-scrollbar-track {
+            background: var(--secondary-color);
+        }
+
+        &::-webkit-scrollbar-thumb {
+            background: var(--text-color);
+
+            @media (any-hover: hover) {
+                &:hover {
+                    background: var(--primary-color);
+                }
+            }
+        }
+
+    }
+}
+
+.lock {
+    overflow: hidden;
+}
+
+.wrapper {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+}
+
+.main {
+    flex: 1 1 auto;
+}
+
+.container {
+    margin: 0 auto;
+    padding: 0 vw(15px, $mobile);
+    max-width: vw(375px, $mobile);
+    width: 100%;
+
+    @media(min-width:$tab) {
+        max-width: vw(708px, $tablet);
+        padding: unset;
+    }
+
+    @media(min-width:$desk) {
+        max-width: vw(1680px, $desktop);
+    }
+}
+
+.gap {
+    display: flex;
+    flex-direction: column;
+    // padding: vw(100px, $mobile) 0;
+    gap: vw(100px, $mobile);
+
+    @media (min-width: $tab) {
+        // padding: vw(120px, $tablet) 0;
+        gap: vw(120px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+        // padding: vw(180px, $desktop) 0;
+        gap: vw(180px, $desktop);
+    }
+}
+
+@keyframes loadPage {
+    0% {
+        opacity: 0;
+        visibility: hidden;
+    }
+
+    100% {
+        opacity: 1;
+        visibility: visible;
+    }
+}

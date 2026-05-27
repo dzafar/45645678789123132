@@ -1,0 +1,154 @@
+@mixin line-camp($count) {
+    display: -webkit-box;
+    text-overflow: ellipsis;
+    -webkit-line-clamp: $count;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+h2 {
+    display: flex;
+    flex-direction: column;
+    color: var(--New-red, #A32A29);
+    font-family: $Annabelle;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 90%;
+    text-align: left;
+    font-size: vw(48px, $mobile);
+
+    @media (min-width: $tab) {
+        font-size: vw(96px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+        font-size: vw(128px, $desktop);
+    }
+
+    span {
+        text-align: right;
+        color: var(--Black, #151515);
+        font-family: $Georgia;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 120%;
+        font-size: vw(32px, $mobile);
+
+        @media (min-width: $tab) {
+            font-size: vw(64px, $tablet);
+        }
+
+        @media (min-width: $desk) {
+            font-size: vw(72px, $desktop);
+        }
+    }
+}
+
+h3 {
+    color: var(--Black, #151515);
+    font-family: $Georgia;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 120%;
+
+    font-size: vw(20px, $mobile);
+
+    @media (min-width: $tab) {
+        font-size: vw(27px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+        font-size: vw(32px, $desktop);
+    }
+}
+
+p {
+    color: var(--Black, #151515);
+    font-family: $Manrope;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+    font-size: vw(14px, $mobile);
+
+    @media (min-width: $tab) {
+        font-size: vw(20px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+        font-size: vw(20px, $desktop);
+    }
+}
+
+a {
+    color: #000;
+    font-family: $Manrope;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 145%;
+    transition: all 0.3s;
+    font-size: vw(16px, $mobile);
+
+    @media (min-width: $tab) {
+        font-size: vw(24px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+        font-size: vw(24px, $desktop);
+    }
+
+    @media (any-hover: hover) {
+        &:hover {
+            color: var(--New-red, #A32A29);
+            text-decoration: underline;
+        }
+    }
+}
+
+.text--40 {
+    color: var(--Black, #151515);
+    font-family: $Georgia;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 120%;
+    font-size: vw(20px, $mobile);
+
+    @media (min-width: $tab) {
+        font-size: vw(32px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+        font-size: vw(40px, $desktop);
+    }
+}
+
+.text--14,
+.text--14 * {
+    color: var(--Gray, #4D4D4D);
+    font-family: $Manrope;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+    font-size: vw(14px, $mobile);
+
+    @media (min-width: $tab) {
+        font-size: vw(14px, $tablet);
+    }
+
+    @media (min-width: $desk) {
+        font-size: vw(14px, $desktop);
+    }
+}
+
+// .splide__list {
+//     transition: all 0.3s;
+// }
+
+// .splide__list:active {
+//     transition: unset;
+// }
+ 
+// @media (any-hover: hover) {
+//     .splide__list:hover {
+//         transition: unset;
+//     }
+// }

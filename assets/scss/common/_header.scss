@@ -1,0 +1,85 @@
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 2;
+    transition: all 0.3s;
+
+    &__body {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        height: vw(70px, $mobile);
+        padding-left: vw(7px, $mobile);
+        padding-right: vw(7px, $mobile);
+
+        @media (min-width: $tab) {
+            height: vw(100px, $tablet);
+            padding: vw(7px, $tablet) 0;
+        }
+
+        @media (min-width: $desk) {
+            height: vw(100px, $desktop);
+            padding: vw(7px, $desktop) 0;
+        }
+    }
+
+    .header__logo {
+
+        svg {
+            width: vw(56px, $mobile);
+            height: vw(56px, $mobile);
+
+            @media (min-width: $tab) {
+                width: vw(86px, $tablet);
+                height: vw(86px, $tablet);
+            }
+
+            @media (min-width: $desk) {
+                width: vw(86px, $desktop);
+                height: vw(86px, $desktop);
+            }
+        }
+
+        svg path {
+            fill: white;
+        }
+    }
+
+    .lang__current path {
+        stroke: #FFFFFF;
+
+        @media (min-width: $desk) {
+            stroke: var(--pink, #B69B9B);
+        }
+    }
+
+    &.scrolled {
+        background: #FFFFFF;
+
+        .header__logo {
+            svg path {
+                fill: #A32A29;
+            }
+        }
+
+        .lang__drop-item,
+        .lang__drop-item--current,
+        .lang,
+        .lang__current,
+        .lang__drop {
+            color: var(--New-red, #A32A29);
+            border-color: var(--pink, #B69B9B);
+            background: #FFFFFF;
+        }
+
+        .lang__current span {
+            border-color: var(--pink, #B69B9B);
+        }
+
+        .lang__current path {
+            stroke: var(--pink, #B69B9B);
+        }
+    }
+}

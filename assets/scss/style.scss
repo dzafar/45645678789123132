@@ -1,0 +1,16 @@
+@import './common/vars';
+@import './functions';
+@import './common/nullstyle';
+@import './common/general';
+@import './common/header';
+@import './common/fonts';
+@import './common/common';
+
+// Pages 
+@import './pages/sections/hero';
+@import './pages/main-page';
+
+//Модули
+@import './modules/forms/form';
+@import './modules/lang';
+@import './modules/splide__arrows';
